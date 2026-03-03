@@ -1,0 +1,22 @@
+# Go binaries
+RS485/go/echo_demo
+RS485/go/test_demo
+RS485/go/ch2send_demo
+
+# Go build cache
+RS485/go/bin/
+
+# C compiled binaries
+RS485/c/main
+RS485/c/bin/
+CAN/wiringPi/send/can_send
+CAN/wiringPi/receive/can_receive
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Editor
+.vscode/
+*.swp
